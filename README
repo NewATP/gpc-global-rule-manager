@@ -1,0 +1,8 @@
+Global Privacy Control (GPC) Rule Manager
+A lightweight, privacy‑first extension module for enforcing Global Privacy Control across Chromium browsers.
+
+🔐 Overview
+This project provides a global, persistent, standards‑compliant GPC implementation using Chrome’s Declarative Net Request (DNR) API.
+It automatically injects the Sec-GPC: 1 header into all outgoing requests when enabled, ensuring a consistent privacy signal across the web.
+
+The module also integrates cleanly with privacy tools like Privacy Badger, uBlock Origin, and Malwarebytes Browser Guard, forming part of a layered privacy stack.
